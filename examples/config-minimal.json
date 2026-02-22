@@ -1,0 +1,24 @@
+{
+  "debug": false,
+  "updateIntervalMs": 500,
+  "defaultPreset": "default",
+  "defaultProcessTreeMode": false,
+  "themeName": "ussy-dark",
+  "panels": {
+    "showCpu": true,
+    "showMem": true,
+    "showDisk": true,
+    "showNet": true,
+    "showProc": true,
+    "showTemp": false,
+    "showGpu": false
+  },
+  "linux": {
+    "includeLoopDevices": false,
+    "interfaceAllowlist": [],
+    "enableGpuStats": false
+  },
+  "remoteModeEnabled": false,
+  "activeRemoteHostId": null,
+  "remoteHosts": []
+}

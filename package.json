@@ -1,0 +1,35 @@
+{
+  "name": "topussy",
+  "version": "0.1.0",
+  "description": "btop-style OpenTUI system monitor with multi-host support",
+  "module": "src/main.ts",
+  "type": "module",
+  "bin": {
+    "topussy": "dist/main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ussyverse/topussy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ussyverse/topussy/issues"
+  },
+  "homepage": "https://github.com/ussyverse/topussy#readme",
+  "scripts": {
+    "dev": "bun run src/main.ts",
+    "build": "bun build ./src/main.ts --outdir ./dist --target bun",
+    "start": "bun run ./dist/main.js",
+    "remote-stub": "bun run src/remote/stubCli.ts",
+    "release:dry": "bunx tsc --noEmit && bun run build && bun test"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.1.81",
+    "zod": "^4.3.6"
+  }
+}

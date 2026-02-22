@@ -1,0 +1,36 @@
+{
+  "debug": true,
+  "updateIntervalMs": 500,
+  "defaultPreset": "remote",
+  "defaultProcessTreeMode": false,
+  "themeName": "ussy-dark",
+  "panels": {
+    "showCpu": true,
+    "showMem": true,
+    "showDisk": true,
+    "showNet": true,
+    "showProc": true,
+    "showTemp": true,
+    "showGpu": true
+  },
+  "linux": {
+    "includeLoopDevices": false,
+    "interfaceAllowlist": [],
+    "enableGpuStats": true
+  },
+  "remoteModeEnabled": true,
+  "activeRemoteHostId": "lab-a",
+  "remoteHosts": [
+    {
+      "id": "lab-a",
+      "name": "lab-a",
+      "baseUrl": "http://127.0.0.1:9090"
+    },
+    {
+      "id": "prod-x",
+      "name": "prod-x",
+      "baseUrl": "https://metrics.example.com",
+      "authToken": "replace-me"
+    }
+  ]
+}
